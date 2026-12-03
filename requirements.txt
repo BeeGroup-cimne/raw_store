@@ -1,4 +1,4 @@
-beelib @ git+https://github.com/BeeGroup-cimne/beelib@4d65e9d6aef4cf76d34652b93723ed820070ba6b
+beelib @ git+https://github.com/BeeGroup-cimne/beelib@d3d758cba52fcba17e6c00d37a8c6f3e29d27bec
 duckdb==0.10.1
 elementpath==4.4.0
 falcon==3.1.3
