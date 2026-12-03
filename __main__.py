@@ -321,7 +321,7 @@ def store_consumer(database):
             except Exception as e:
                 record_failed = True
                 save_errors_by_table[table] = save_errors_by_table.get(table, 0) + 1
-                logger.debug(f"Error saving to {table} with {e}", exc_info=True)
+                logger.error(f"Error saving to {table}: {e}", exc_info=True, extra={"cloudwatch": True})
         stats["failed" if record_failed else "ok"] += 1
         logger.info(f"saved with processing time {time.time() - start}")
         flush_summary_if_due()
